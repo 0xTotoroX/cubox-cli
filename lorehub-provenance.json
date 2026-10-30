@@ -5,7 +5,7 @@
   "recorded_revision": "d9e6edb6919741817af4fa11f6f4b02827097823",
   "revision_role": "import_source",
   "version": "1.0.10+lorehub.1",
-  "tree_sha256": "ba79b25102daf0bf1456ea04e70827fd32282502b7854e272d7ecb14f46ed35a",
+  "tree_sha256": "2938313fb73ff11f4822f6816b2d2f26b78e4303f47c77c4ba502e75eb7bddac",
   "skill": {
     "name": "cubox",
     "path": "skills/cubox"
@@ -17,9 +17,9 @@
     "FORK.md": "a6bab607f890a4c4da47795c7f8ef2996a95a9502e4a3c17853a764c33316153",
     "LICENSE": "a2e0e92411925981be27438dd5a75ff992a15200dc63a6bdccd88001e6d9b911",
     "Makefile": "53d57e64ee8b1f94e5df0696f7a189244c786152b7997524c30ba740d2089cef",
-    "README.md": "8dbfa005043f77f113832371b7ecf53c1878fe9c668805ceaf9f6138acbf5d3f",
-    "README.zh.md": "1466ef7f97505a8c17d2ea5ecf5b73de240fddc2c58acf41d768c90580dbd59f",
-    "cmd/AGENTS.md": "648692678ae094c6a5f2b49e4f02eb14e9c8c40f817e7a862dcc87ce00c14a16",
+    "README.md": "ade5ebb489f9a903705db43ac36491d5da695cd92e9f33747661b01fcd58bad7",
+    "README.zh.md": "4bdce6fe7d302ae63ddb44fbd8a96a4a7fc9bf156d32c9027e311e78d58b0d65",
+    "cmd/AGENTS.md": "41301d71493340ae19550e0df24fd234f30bb16cee4bc2b51c63383b5c119382",
     "cmd/ai.go": "a50312a810d6b3fa2b5d40c342e6f8c5cd5ba7f74a328056c2cd725f32a9a7e5",
     "cmd/annotation.go": "0e50ccb5bdfe12f5a247ff8f39de5786efabd257ddc835b1c96fbb3b9724ad5f",
     "cmd/archive.go": "3de762a5c69c86b14296cfb4b7cca25b537cc04bfab9cb5737cdf8520e5b22a3",
@@ -27,8 +27,8 @@
     "cmd/card.go": "651477309cb642b17ada55b5085309e2c60062d374676f9d8abb0dc03ad688b9",
     "cmd/card_batch.go": "07a80409a8058cce3094b93c9d96953f8fda675bfc12893bd7de8afc955f2437",
     "cmd/card_batch_test.go": "63267f258985bfb70400073d1506ef2819609665776b9ccd12ac5162ea315954",
-    "cmd/delete.go": "7e6aba5f2aadaa39f32cf7c90b6d4a2bed518aa5555b4f0fd0b4074fce45a6a4",
-    "cmd/delete_test.go": "b2265ab89d40a09e26470301527b02dd45b478589dd09ea9cdf0d30a49c54eae",
+    "cmd/delete.go": "cea29dc1384c290d0337383e289f663ad578d557ab5187707f5378eb46a7d8bc",
+    "cmd/delete_test.go": "7f31c8fb06a9376723b6296b4cea7f3ccd0df5b89fbfc7f179eab901011831eb",
     "cmd/export.go": "83a829291fb47be6e40c4e1fdc426a7eb4e3160fbcc071e03b0b35489c012607",
     "cmd/folder.go": "66158305a0c58e9a1f3e504aa3eca11706b436d4ad5b45ebdccf164be353bc01",
     "cmd/import.go": "faab11a9efaabd9a6267ece9cfa3b5a4ad34aae73c49aae712c6470bc892bec6",
@@ -75,13 +75,13 @@
     "scripts/run.js": "7dcd4d7cb0d2fed1b780595982b039eebd94b515d85353b599cbd051df609988",
     "skills/cubox/SKILL.md": "d463e81974cd02fdc65eeda2c8797b974b1a925f3f176fde928be3153b654af0",
     "skills/cubox/references/card-batch.md": "97859707f394250c5926cefa879bcad68c32f9ea128f6236130233881f5992b2",
-    "skills/cubox/references/card-delete.md": "dd03336aca719be006ff18f2b07e1d1193f858985ea6f13ad830bf21cc84ef24",
+    "skills/cubox/references/card-delete.md": "a8fde7975f2849ce5d53b2c5fb346fa7ceb9534da411773dbb29078858fb758d",
     "skills/cubox/references/card-rag-workflow.md": "3da8db554683746d9e5cb03b08f27704fcc5dea112e78835c5779ccb6b6db10d",
     "skills/cubox/references/deep-links.md": "3d9cadb9a5f662ffeb2a3a6208af4197c31fb85df5910cb4e246fc09896272cf"
   },
   "sync": {
     "schema_version": 1,
-    "source_commit": "fdb078d08076ce35abc9ba4382e711c732501074",
+    "source_commit": "20d308d4f5d8ce60ba7e16f0f06c3dcf2f539444",
     "source_path": "modules/cubox-cli",
     "modes": {
       ".github/workflows/release.yml": "100644",
